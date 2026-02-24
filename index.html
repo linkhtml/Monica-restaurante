@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurante Mónica</title>
+
+<style>
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:#f5efe6;
+color:#3b2a1a;
+scroll-behavior:smooth;
+}
+
+/* MENU */
+nav{
+background:#4e2f1c;
+padding:18px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav a{
+color:white;
+margin:0 20px;
+text-decoration:none;
+font-weight:bold;
+font-size:18px;
+}
+
+nav a:hover{
+color:#d4a017;
+}
+
+/* HERO */
+.hero{
+background-image:url('imagens/capa.jpg');
+background-size:cover;
+background-position:center;
+height:480px;
+}
+
+/* TÍTULO */
+.titulo-restaurante{
+text-align:center;
+padding:50px 20px;
+}
+
+.titulo-restaurante h1{
+font-size:50px;
+color:#2c1a0f;
+}
+
+.titulo-restaurante p{
+color:#b8860b;
+font-size:18px;
+}
+
+/* SEÇÕES */
+section{
+padding:80px 10%;
+}
+
+h2{
+text-align:center;
+color:#b8860b;
+margin-bottom:40px;
+}
+
+/* SOBRE */
+#sobre{
+text-align:center;
+font-size:18px;
+line-height:1.7;
+}
+
+/* CARDÁPIO */
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:18px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+overflow:hidden;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card h3{
+padding:20px;
+text-align:center;
+}
+
+/* ESPAÇO */
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.galeria img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:18px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.galeria img:hover{
+transform:scale(1.05);
+}
+
+/* MAPA */
+iframe{
+width:100%;
+height:350px;
+border-radius:20px;
+border:none;
+}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 22px;
+border-radius:50px;
+font-weight:bold;
+text-decoration:none;
+box-shadow:0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* FOOTER */
+footer{
+background:#3b2416;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:60px;
+}
+
+@media(max-width:768px){
+.titulo-restaurante h1{
+font-size:34px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#sobre">Sobre</a>
+<a href="#cardapio">Cardápio</a>
+<a href="#espaco">Espaço</a>
+<a href="#localizacao">Localização</a>
+</nav>
+
+<div class="hero"></div>
+
+<div class="titulo-restaurante">
+<h1>Restaurante Mónica</h1>
+<p>Culinária Africana & Tradicional</p>
+</div>
+
+<section id="sobre">
+<h2>Sobre Nós</h2>
+<p>
+Sabores tradicionais angolanos preparados com dedicação e amor.<br>
+Um espaço acolhedor, confortável e ideal para momentos especiais.
+</p>
+<p><strong> O nosso preço vária a parte a partir de 10€</strong></p>
+</section>
+
+<section id="cardapio">
+<h2>Cardápio</h2>
+<div class="cards">
+<div class="card"><img src="imagens/muamba.jpg"><h3>Muamba</h3></div>
+<div class="card"><img src="imagens/mufete.jpg"><h3>Mufete</h3></div>
+<div class="card"><img src="imagens/calulu.jpg"><h3>Calulu</h3></div>
+<div class="card"><img src="imagens/feijoada.jpg"><h3>Feijoada</h3></div>
+</div>
+</section>
+
+<section id="espaco">
+<h2>Nosso Espaço</h2>
+<div class="galeria">
+<img src="imagens/espaco1.jpg">
+<img src="imagens/espaco2.jpg">
+<img src="imagens/espaco3.jpg">
+<img src="imagens/espaco4.jpg">
+<img src="imagens/espaco5.jpg">
+</div>
+</section>
+
+<section class="localizacao">
+  <h2>📍 Localização</h2>
+
+  <p>
+    <strong>Shopping Brasília</strong><br>
+    Piso -1, Loja 303<br>
+    Porto – Campo 24 de Agosto<br>
+    🚇 Desce na estação <strong>Campo 24 de Agosto</strong> e caminha até ao shopping
+  </p>
+
+  <div class="mapa">
+    <iframe
+      src="https://www.google.com/maps?q=Shopping+Brasília+Porto&output=embed"
+      width="100%"
+      height="350"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+<!-- ⚠️ TROCA O NÚMERO -->
+<a class="whatsapp" href="https://wa.me/351934585130" target="_blank">
+WhatsApp
+</a>
+
+<footer>
+© 2026 Restaurante Mónica
+</footer>
+
+</body>
+</html>
